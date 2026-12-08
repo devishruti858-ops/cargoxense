@@ -45,5 +45,5 @@ cargoxense/
   server/   Node.js + Express + Socket.IO + SQLite (the backend)
   client/   React + TypeScript + Vite + Tailwind (the frontend)
 ```
-
-See the team explanation doc for a part-by-part breakdown you can use to answer judge questions.
+License
+This project is licensed under the MIT License — see the LICENSE file for details.
